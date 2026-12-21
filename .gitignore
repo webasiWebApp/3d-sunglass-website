@@ -46,3 +46,4 @@ ehthumbs.db
 # Temporary / Scratch files
 scratch/
 *.log
+config.bat
